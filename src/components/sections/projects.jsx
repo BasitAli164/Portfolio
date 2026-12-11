@@ -325,13 +325,6 @@ function ProjectCard({ project, large = false }) {
             </a>
           )}
         </div>
-        <a
-          href="#"
-          className="group/link inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-foreground transition-colors hover:text-primary"
-        >
-          Case Study
-          <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
-        </a>
       </div>
     </article>
   );
