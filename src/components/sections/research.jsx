@@ -12,8 +12,7 @@ import {
 import { Container } from "@/components/ui/container";
 import {
   AREAS_OF_INTEREST,
-  PUBLICATIONS,
-  RESEARCH_PROJECTS,
+  PUBLICATIONS
 } from "@/lib/research-data";
 
 /* ═══════════════════════════════════════════════════════════
