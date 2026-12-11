@@ -312,18 +312,6 @@ function ProjectCard({ project, large = false }) {
             <GithubIcon className="h-3.5 w-3.5" />
             Code
           </a>
-          {project.demo && (
-            <a
-              href={project.demo}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${project.title} live demo`}
-              className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-muted-foreground transition-colors hover:text-primary"
-            >
-              <ExternalLink className="h-3.5 w-3.5" />
-              Demo
-            </a>
-          )}
         </div>
         {project.demo && (
             <a
