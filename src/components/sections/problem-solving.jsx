@@ -159,26 +159,20 @@ export function ProblemSolving() {
                   </p>
                   <p className="text-muted-foreground">
                     <span className="text-emerald-accent">[INFO]</span>{" "}
-                    Platform: HackerRank
+                    Platform: HackerRank &amp; MITIT
                   </p>
                   <p className="text-muted-foreground">
-                    <span className="text-emerald-accent">[INFO]</span>{" "}
-                    Topics: algorithms, data structures, logic
+                    <span className="text-primary">[ACHIEVEMENT]</span>{" "}
+                    Ranked #1,231 / 12,885 in HackerRank Hackathon
                   </p>
                   <p className="text-muted-foreground">
-                    <span className="text-yellow-500">[WARN]</span>{" "}
-                    Some statistics pending verification
+                    <span className="text-emerald-accent">[SUCCESS]</span>{" "}
+                    Qualified Round 1 of MITIT Coding Competition
                   </p>
                   <p className="text-muted-foreground">
-                    <span className="text-primary">[TODO]</span>{" "}
-                    Update via admin dashboard
+                    <span className="text-primary">[ACTIVE]</span>{" "}
+                    Continuous DSA &amp; problem-solving practice
                   </p>
-                </div>
-
-                <div className="mt-4 flex items-center gap-1.5 border-t border-border pt-3 text-muted-foreground">
-                  <span className="text-primary">$</span>
-                  <span className="inline-block h-3 w-1.5 animate-pulse bg-primary" />
-                  <span className="ml-2 opacity-60">// awaiting data</span>
                 </div>
               </div>
             </div>

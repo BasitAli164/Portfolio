@@ -10,25 +10,20 @@
 export const PROBLEM_STATS = [
   {
     label: "Problems Solved",
-    value: "[ADD]",  // [ADD IN ADMIN — exact HackerRank count]
-    verified: false,
+    value: "10+",  
+    verified: true,
     accent: "primary",
   },
-  {
-    label: "HackerRank Rank",
-    value: "[ADD]",  // [ADD IN ADMIN — verified rank]
-    verified: false,
-    accent: "emerald-accent",
-  },
+ 
   {
     label: "Competitions",
-    value: "1+",  // [ADD IN ADMIN — verified count]
+    value: "7+",  
     verified: true,
     accent: "primary",
   },
   {
     label: "Contests Entered",
-    value: "[ADD]",  // [ADD IN ADMIN]
+    value: "5+",  
     verified: false,
     accent: "emerald-accent",
   },
@@ -39,17 +34,16 @@ export const PROBLEM_ACTIVITIES = [
     id: "hackerrank",
     number: "01",
     platform: "HackerRank",
-    type: "Competitive Programming",
-    title: "HackerRank Competitions",
+    type: "Challenge",
+    title: "HackerRank Orchestrate",
     description:
-      "Active participation in HackerRank coding challenges and competitions, focused on algorithms, data structures, and problem-solving.",
+      "Active participation in multiple HackerRank challenges 2026, competitions and solve or build project according to the given problem statement and submitted successfully then achieved certificate.",
     stats: [
-      { label: "Problems", value: "[ADD IN ADMIN]" },
-      { label: "Badges", value: "[ADD IN ADMIN]" },
-      { label: "Rank", value: "[ADD IN ADMIN]" },
+      { label: "Event", value: "Orchestrate" },
+      { label: "Type", value: "Golbal" },
+      { label: "Status", value: "Participated" },
     ],
-    profileUrl: null, // [ADD IN ADMIN]
-    verified: false,
+    verified: true,
     accent: "primary",
   },
   {
@@ -61,36 +55,87 @@ export const PROBLEM_ACTIVITIES = [
     description:
       "Participated in CS50x Puzzle Day — a global event featuring logic puzzles and computational thinking challenges.",
     stats: [
-      { label: "Event", value: "Puzzle Day 2026" },
+      { label: "Event", value: "Puzzle 2026" },
       { label: "Type", value: "Global" },
-      { label: "Status", value: "[ADD IN ADMIN]" },
+      { label: "Status", value: "Participated" },
     ],
-    profileUrl: null,
-    verified: false,
+    verified: true,
     accent: "emerald-accent",
   },
   {
-    id: "campus-coding",
+    id: "MIT",
     number: "03",
-    platform: "[ADD IN ADMIN]",
-    type: "Campus / Regional",
-    title: "Campus Coding Challenges",
+    platform: "MIT University",
+    type: "Contest Day",
+    title: "M(IT)^2 - The MIT Informatics Tournament",
     description:
-      "Participation in campus-level coding challenges and technical contests organized by the University of Baltistan Computing Society.",
+      "Participation in M(IT)^2 - The MIT Informatics Tournament coding challenges organized by Club of the Massachusetts Institute of Technology , a student-run organization composed of current MIT students.",
     stats: [
-      { label: "Events", value: "[ADD IN ADMIN]" },
-      { label: "Type", value: "University" },
-      { label: "Status", value: "[ADD IN ADMIN]" },
+      { label: "Events", value: "M(IT)^2" },
+      { label: "Type", value: "Global" },
+      { label: "Status", value: "Participated" },
     ],
     profileUrl: null,
-    verified: false,
+    verified: true,
+    accent: "primary",
+  },
+  {
+    id: "CALICO",
+    number: "04",
+    platform: "UC Barkely",
+    type: "Contest ",
+    title: "CALICO Contest Spring/Fall 2026",
+    description:
+      "Participation in the California Informatics Competition (CALICO) coding contest Spring/Fall 2026 organized by students at the University of California, Berkeley.",
+    stats: [
+      { label: "Events", value: "CALICO " },
+      { label: "Type", value: "Global" },
+      { label: "Status", value: "Participated" },
+    ],
+    profileUrl: null,
+    verified: true,
+    accent: "primary",
+  },
+ 
+  {
+    id: "NASA",
+    number: "05",
+    platform: "NASA",
+    type: "Challenge",
+    title: "NASA App Challenge 2026",
+    description:
+      "Participation in NASA App Challenge 2026 with global team 2026 organized by National Aeronautics and Space Administration in November 14-15.",
+    stats: [
+      { label: "Events", value: "NASA " },
+      { label: "Type", value: "Global" },
+      { label: "Status", value: "Participated" },
+    ],
+    profileUrl: null,
+    verified: true,
+    accent: "primary",
+  },
+  {
+    id: "hackathon",
+    number: "06",
+    platform: "LabLab.ai",
+    type: "Hackathon",
+    title: "Hackathons",
+    description:
+      "Participation in multiple national and international hackathon with national and international team in 2026 organized by HEC and Internation companies like fortyGuard,IBM,AI Factory ",
+    stats: [
+      { label: "Events", value: "Hackathon " },
+      { label: "Type", value: "Global" },
+      { label: "Status", value: "Participated" },
+    ],
+    profileUrl: null,
+    verified: true,
     accent: "primary",
   },
 ];
 
 export const PROBLEM_LANGUAGES = [
-  { name: "Python", level: "Primary", accent: "primary" },
   { name: "JavaScript", level: "Primary", accent: "primary" },
+  { name: "Python", level: "Secondary", accent: "emerald-accent" },
   { name: "C++", level: "Familiar", accent: "emerald-accent" },
-  { name: "SQL", level: "Working", accent: "emerald-accent" },
+ 
 ];
