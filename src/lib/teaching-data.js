@@ -46,7 +46,7 @@ export const TEACHING_EXPERIENCES = [
     subtitle: "Department of Computer Science UOBS",
     role: "Peer Mentor",
     audience: "Junior CS students",
-    // date: "2026",
+    date: "March 2025",
     // duration: " Year",
     location: "Skardu, Pakistan",
     status: "Completed",
