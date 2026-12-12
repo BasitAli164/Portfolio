@@ -290,6 +290,50 @@ export const PROJECTS = [
     certificate: "https://drive.google.com/file/d/1jBaBEEk6ICpzfOVSsIhJ3H3qA-5bNSbV/view?usp=sharing",
     accent: "primary",
   },
+    {
+    id: "ai-text-summarizer",
+    number: "13",
+    title: "AI Text Summarizer",
+    subtitle: "Streamlit + Groq API Text Summarization Web App",
+    category: "Generative AI",
+    categoryColor: "emerald-accent",
+    featured: false,
+    status: "Live",
+    year: "2026",
+    isFYP: false,
+    problem:
+      "Reading and condensing long documents (PDF, DOCX, TXT) is time-consuming. Manually extracting key points from large texts, especially those exceeding model context limits, leads to missed information and inconsistent summaries.",
+    contribution:
+      "Built this live application for junior Computer Science students at the Department of Computer Science, University of Baltistan, under the supervision of the Head of Department, while teaching Generative AI. Designed the chunk-based summarization pipeline, Groq API integration, multi-format document extraction (PDF/DOCX/TXT), and the Streamlit interface.",
+    description:
+      "An AI-powered text summarization web app built with Streamlit and Groq API. Users can paste text or upload PDF, DOCX, and TXT documents. Long texts are automatically split into ~12,000-character chunks, each summarized individually, then combined into one coherent final summary using the openai/gpt-oss-20b model. Supports progress tracking and downloading the summary as a TXT file.",
+    technologies: ["Python", "Streamlit", "Groq API", "GPT-OSS-20B", "PyPDF2", "python-docx"],
+    github: "https://github.com/BasitAli164/ai-summarizer", 
+    demo: "https://ai-summarizer-uobs.streamlit.app/", 
+    accent: "emerald-accent",
+  },
+    {
+    id: "image-mathematical-lab",
+    number: "14",
+    title: "Image Mathematical Lab",
+    subtitle: "Interactive Linear Algebra & Image Processing Educational Tool",
+    category: "Generative AI",
+    categoryColor: "primary",
+    featured: false,
+    status: "Live",
+    year: "2026",
+    isFYP: false,
+    problem:
+      "Mathematics students learn Linear Algebra and image processing concepts theoretically but lack an interactive, transparent tool to see how matrices, eigenvalues, SVD, convolution, and transformations actually operate on real images at the pixel level — without hidden AI black boxes.",
+    contribution:
+      "Built this live application for 6th semester Mathematics students at the Department of Computer Science, University of Baltistan, as their semester project. Designed and implemented the full mathematical workspace: matrix operations, enhancement, noise reduction, edge detection, PCA, SVD compression, feature extraction, and report generation — all using deterministic NumPy/SciPy/OpenCV algorithms. Integrated a Groq API (LLaMA-3) explainer to translate mathematical results into plain language without hallucinating data. Wrote 240+ automated pytest cases to verify mathematical correctness.",
+    description:
+      "An educational Streamlit web application that demonstrates Linear Algebra and mathematical image-processing algorithms on digital images. Features a three-level mathematical workspace (formula → step-by-step derivation → pixel-level inspection), nine modules covering matrix exploration, enhancement, noise reduction, edge detection, PCA, SVD compression, feature analysis, and reports (MSE, PSNR, SSIM). Every operation records the actual formula and derivation — no pre-trained AI models are used for image processing. An optional AI explainer (Groq LLaMA-3) provides 6-point plain-language explanations for each operation.",
+    technologies: ["Python", "Streamlit", "NumPy", "SciPy", "OpenCV", "Groq API", "LLaMA-3"],
+    github: "https://github.com/BasitAli164/Image-Mathematical-Lab",
+    demo: "https://mathvisionlab.streamlit.app/",
+    accent: "primary",
+  },
 ];
 
 export const PROJECT_CATEGORIES = [
