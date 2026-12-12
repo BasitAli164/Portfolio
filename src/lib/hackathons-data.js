@@ -72,21 +72,21 @@ export const HACKATHONS = [
     accent: "emerald-accent",
   },
   {
-    id: "signpulse-hack",
-    number: "05",
-    name: "Sign Language AI Hackathon",
-    organizer: "By AI Factory & LabLab.AI",
-    date: "2025",
-    role: "Developer",
-    project: "SignPulseAI",
-    projectDescription:
-      "Real-time sign language recognition system built during a collaborative hackathon with an international team.",
-    status: "Participated",
-    statusColor: "primary",
-    result: "Acheived Certificate",
-    certificate: "https://drive.google.com/file/d/1TOuzHUKwJnr3Ndl4eCMEJt5Pic2uWiEU/view?usp=sharing",
-    accent: "primary",
-  },
+  id: "ares-marswalk",
+  number: "05",
+  name: "NASA Space Apps Challenge 2026",
+  organizer: "By NASA Space Apps Challenge",
+  date: "2026",
+  role: "Developer",
+  project: "ARES – MarsWalk Navigation System",
+  projectDescription:
+    "Mars surface navigation and mission-planning platform featuring FAST & SAFE route planning, terrain analysis, EVA estimations, round-trip mission planning, and an AI-powered assistant.",
+  status: "Completed",
+  statusColor: "primary",
+  result: "Acheived Certificate",
+  certificate: "https://drive.google.com/file/d/1jBaBEEk6ICpzfOVSsIhJ3H3qA-5bNSbV/view?usp=sharing",
+  accent: "primary",
+},
 ];
 
 export const HACKATHON_STATS = [
