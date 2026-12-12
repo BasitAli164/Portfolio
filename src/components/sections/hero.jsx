@@ -309,11 +309,11 @@ export function Hero() {
 
                 <div className="relative aspect-square overflow-hidden rounded-full border-2 border-border bg-surface shadow-2xl">
                   <Image
-                    src="/profile.JPG"
+                    src="/profiles.JPG"
                     alt={PROFILE.name}
                     fill
-                    sizes="320px"
-                    className="object-cover"
+                    sizes="300px"
+                    className=" object-center object-cover "
                     priority
                   />
                 </div>
