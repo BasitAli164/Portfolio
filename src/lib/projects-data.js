@@ -268,10 +268,10 @@ export const PROJECTS = [
     accent: "emerald-accent",
   },
     {
-    id: "hackerrank-orchestrate",
-    number: "05",
-    title: "AI Support Triage Agent",
-    subtitle: "HackerRank Orchestrate — 24-Hour AI Agent Hackathon",
+    id: "ares-marswalk",
+    number: "06",
+    title: "ARES – MarsWalk Navigation System",
+    subtitle: "NASA Space Apps Challenge 2026 — Interplanetary Survival Guide: Martian Map",
     category: "Hackathon",
     categoryColor: "primary",
     featured: true,
@@ -279,15 +279,15 @@ export const PROJECTS = [
     year: "2026",
     isFYP: false,
     problem:
-      "Support teams need to triage tickets quickly and safely. The challenge was to build an AI agent in 24 hours that classifies tickets, assesses urgency, decides whether to reply or escalate, and handles high-risk cases (fraud, identity theft, security vulnerabilities) without hallucinating.",
+      "Future Mars astronauts need a way to navigate unfamiliar terrain, plan safe routes, and identify scientifically valuable locations using fragmented NASA data. The challenge was to build a layered, integrated view of a Martian location or route that helps a human explorer plan and carry out a successful Marswalk.",
     contribution:
-      "Built a RAG (Retrieval-Augmented Generation) support triage agent from scratch under 24-hour time pressure. Implemented FAISS vector store with all-MiniLM-L6-v2 sentence-transformers for semantic search across 7,122 documentation chunks from HackerRank, Claude, and Visa. Added a risk detection system to flag high-priority tickets and clear escalation logic for sensitive cases. Powered by Groq's Llama 3.3 70B for low-latency inference. Completed a 30-minute voice-based AI judge interview defending the RAG architecture, retrieval strategy, hallucination prevention, and speed/accuracy trade-offs. Ranked 1231st globally out of 12,885 participants from 48 countries. Received Certificate of Excellence.",
+      "Worked as a Developer on the ARES team. Contributed to core application functionality, route planning logic (FAST & SAFE routes), terrain analysis features, and AI-powered mission-context integration for the assistant. Collaborated with an international team across Australia, Pakistan, and Indonesia to deliver the working platform within the 48-hour hackathon window.",
     description:
-      "Solo 24-hour hackathon project for HackerRank Orchestrate (May 2026). Built an end-to-end AI support triage agent using RAG: semantic retrieval over 7,122 documentation chunks via FAISS and sentence-transformers, risk-aware escalation for fraud/security tickets, and structured CSV output submitted before deadline. Evaluated on code quality, output accuracy, AI chat transcript, and a live AI judge interview.",
-    technologies: ["Python", "pandas", "sentence-transformers", "FAISS", "Groq API", "Llama 3.3 70B"],
-    github: "YAHAN_GITHUB_REPO_LINK_DAALEIN",
-    demo: "YAHAN_LIVE_DEMO_LINK_DAALEIN", // agar live demo nahi hai to yeh line hata dein
-    certificate: "https://drive.google.com/file/d/1GmNVpCiP0FuRw_gTDo76G2w7jotY7fdr/view?usp=sharing",
+      "ARES is a Mars surface navigation and mission-planning platform built for the NASA Space Apps Challenge 2026. It features FAST & SAFE route planning, terrain analysis, EVA estimations, round-trip mission planning, and an AI-powered assistant. Built with NASA open data to help future explorers navigate the Martian surface safely and efficiently.",
+    technologies: ["JavaScript", "Generative AI", "Web Development", "NASA Open Data"],
+    github: "https://github.com/BasitAli164/ares-marswalk-navigation",
+    demo: "https://ares-marswalk-navigation.vercel.app/", // aapki post mein lnkd.in/dqMnvF9V diya tha
+    certificate: "https://drive.google.com/file/d/1jBaBEEk6ICpzfOVSsIhJ3H3qA-5bNSbV/view?usp=sharing",
     accent: "primary",
   },
 ];
