@@ -48,7 +48,7 @@ export const EXPERIENCES = [
   
   {
     id: "akrsp-internship",
-    number: "03",
+    number: "02",
     type: "Internship",
     typeColor: "primary",
     role: "Web Development Intern",
@@ -80,7 +80,7 @@ export const EXPERIENCES = [
   },
   {
     id: "hackathon-teams",
-    number: "04",
+    number: "03",
     type: "Collaborative",
     typeColor: "primary",
     role: "Team Developer",
@@ -115,7 +115,7 @@ export const EXPERIENCES = [
   },
   {
     id: "kiro-internship",
-    number: "02",
+    number: "04",
     type: "Internship",
     typeColor: "emerald-accent",
     role: "Full Stack Development Trainee",

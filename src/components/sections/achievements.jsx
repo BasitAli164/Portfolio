@@ -8,6 +8,7 @@ import {
   AlertCircle,
   Trophy,
   Sparkles,
+  ExternalLink,
 } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { ACHIEVEMENTS, LEADERSHIP } from "@/lib/achievements-data";
@@ -116,7 +117,7 @@ export function Achievements() {
                 <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-muted-foreground">
                   Certifications
                 </p>
-                <p className="mt-1.5 text-xl font-bold text-primary">1+</p>
+                <p className="mt-1.5 text-xl font-bold text-primary">3+</p>
               </div>
               <div>
                 <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-muted-foreground">
@@ -213,7 +214,7 @@ export function Achievements() {
             {ACHIEVEMENTS.map((ach) => {
               const isEmerald = ach.accent === "emerald-accent";
               const hasPlaceholder =
-                ach.year?.includes("[ADD") || !ach.verified;
+                ach.year?.includes("[") || !ach.verified;
 
               return (
                 <article
@@ -267,7 +268,7 @@ export function Achievements() {
                   </p>
                   <p
                     className={
-                      ach.year?.includes("[ADD")
+                      ach.year?.includes("[")
                         ? "mt-1 font-mono text-[10px] text-yellow-600 dark:text-yellow-400"
                         : "mt-1 font-mono text-[10px] text-muted-foreground"
                     }
@@ -279,6 +280,24 @@ export function Achievements() {
                   <p className="mt-3 flex-1 text-xs leading-relaxed text-muted-foreground">
                     {ach.description}
                   </p>
+
+                  {/* Evidence link */}
+                  {ach.evidence && (
+                    <a
+                      href={ach.evidence}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${ach.title} evidence`}
+                      className={
+                        isEmerald
+                          ? "mt-3 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-emerald-accent transition-colors hover:text-emerald-accent/80"
+                          : "mt-3 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-primary transition-colors hover:text-primary/80"
+                      }
+                    >
+                      <ExternalLink className="h-3 w-3" />
+                      Evidence
+                    </a>
+                  )}
 
                   {/* Pending badge */}
                   {hasPlaceholder && (
@@ -324,7 +343,7 @@ export function Achievements() {
             {LEADERSHIP.map((role) => {
               const isEmerald = role.accent === "emerald-accent";
               const hasPlaceholder =
-                role.period?.includes("[ADD") || !role.verified;
+                role.period?.includes("[") || !role.verified;
 
               return (
                 <article
@@ -370,7 +389,7 @@ export function Achievements() {
                     </span>
                     <span
                       className={
-                        role.period?.includes("[ADD")
+                        role.period?.includes("[")
                           ? "font-mono text-xs text-yellow-600 dark:text-yellow-400"
                           : "font-mono text-xs text-foreground"
                       }
@@ -383,6 +402,24 @@ export function Achievements() {
                   <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
                     {role.description}
                   </p>
+
+                  {/* Evidence link */}
+                  {role.evidence && (
+                    <a
+                      href={role.evidence}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${role.role} evidence`}
+                      className={
+                        isEmerald
+                          ? "mt-4 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-emerald-accent transition-colors hover:text-emerald-accent/80"
+                          : "mt-4 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-primary transition-colors hover:text-primary/80"
+                      }
+                    >
+                      <ExternalLink className="h-3 w-3" />
+                      Evidence
+                    </a>
+                  )}
 
                   {/* Pending badge */}
                   {hasPlaceholder && (
