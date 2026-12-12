@@ -2,14 +2,10 @@ import {
   Users,
   Calendar,
   MapPin,
-  CheckCircle2,
-  AlertCircle,
   Sparkles,
   Terminal,
   BookOpen,
-  Clock3,
-  Play,
-  ExternalLink,
+  Youtube,
 } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import {
@@ -237,19 +233,13 @@ export function Teaching() {
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
             {TEACHING_EXPERIENCES.map((exp) => {
               const isEmerald = exp.accent === "emerald-accent";
-              const youtubeUrl =
-                typeof exp.youtube === "string" &&
-                exp.youtube.trim() !== "" &&
-                exp.youtube !== "ADD_YOUTUBE_PLAYLIST_OR_CHANNEL_URL"
-                  ? exp.youtube.trim()
-                  : null;
 
               return (
                 <article
                   key={exp.id}
                   className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface p-5 shadow-sm transition-all hover:border-primary/40 hover:shadow-md sm:p-6"
                 >
-                  {/* Top row: number + status */}
+                  {/* Top row: number + role */}
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <span
                       className={
@@ -259,38 +249,6 @@ export function Teaching() {
                       }
                     >
                       {exp.number} / {exp.role}
-                    </span>
-                    <span
-                      className={
-                        exp.verified
-                          ? "flex items-center gap-1.5 rounded-full border border-emerald-accent/40 bg-emerald-accent/10 px-2.5 py-1"
-                          : youtubeUrl
-                            ? "flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/5 px-2.5 py-1"
-                            : "flex items-center gap-1.5 rounded-full border border-border bg-background px-2.5 py-1"
-                      }
-                    >
-                      {exp.verified ? (
-                        <CheckCircle2 className="h-3 w-3 text-emerald-accent" />
-                      ) : youtubeUrl ? (
-                        <Play className="h-3 w-3 text-primary" />
-                      ) : (
-                        <AlertCircle className="h-3 w-3 text-muted-foreground" />
-                      )}
-                      <span
-                        className={
-                          exp.verified
-                            ? "font-mono text-[9px] uppercase tracking-[0.15em] text-emerald-accent"
-                            : youtubeUrl
-                              ? "font-mono text-[9px] uppercase tracking-[0.15em] text-primary"
-                              : "font-mono text-[9px] uppercase tracking-[0.15em] text-muted-foreground"
-                        }
-                      >
-                        {exp.verified
-                          ? "Verified"
-                          : youtubeUrl
-                            ? "Evidence Available"
-                            : "Not Verified"}
-                      </span>
                     </span>
                   </div>
 
@@ -310,26 +268,8 @@ export function Teaching() {
                         <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
                           Date
                         </dt>
-                        <dd
-                          className={
-                            exp.date?.includes("[ADD")
-                              ? "mt-1 font-mono text-xs text-yellow-600 dark:text-yellow-400"
-                              : "mt-1 text-sm font-medium text-foreground"
-                          }
-                        >
-                          {exp.date}
-                        </dd>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-2">
-                      <Clock3 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-accent" />
-                      <div>
-                        <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
-                          Duration
-                        </dt>
                         <dd className="mt-1 text-sm font-medium text-foreground">
-                          {exp.duration || "Not specified"}
+                          {exp.date}
                         </dd>
                       </div>
                     </div>
@@ -341,19 +281,7 @@ export function Teaching() {
                           Audience
                         </dt>
                         <dd className="mt-1 text-sm font-medium text-foreground">
-                          {exp.audience || "Not specified"}
-                        </dd>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-2">
-                      <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-accent" />
-                      <div>
-                        <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
-                          Status
-                        </dt>
-                        <dd className="mt-1 text-sm font-medium text-foreground">
-                          {exp.status || "Not specified"}
+                          {exp.audience}
                         </dd>
                       </div>
                     </div>
@@ -365,7 +293,7 @@ export function Teaching() {
                           Location
                         </dt>
                         <dd className="mt-1 text-sm font-medium text-foreground">
-                          {exp.location || "Not specified"}
+                          {exp.location}
                         </dd>
                       </div>
                     </div>
@@ -405,33 +333,27 @@ export function Teaching() {
                         {exp.outcomes.map((outcome) => (
                           <li
                             key={outcome}
-                            className="flex items-start gap-2 text-xs leading-relaxed text-foreground"
+                            className="text-xs text-foreground"
                           >
-                            <CheckCircle2 className="mt-0.5 h-3 w-3 shrink-0 text-emerald-accent" />
-                            <span>{outcome}</span>
+                            ✓ {outcome}
                           </li>
                         ))}
                       </ul>
                     </div>
                   )}
 
-                  {/* YouTube training / verification link */}
-                  {youtubeUrl && (
-                    <div className="mt-6 border-t border-border pt-4">
+                  {/* YouTube link */}
+                  {exp.youtube && (
+                    <div className="mt-4">
                       <a
-                        href={youtubeUrl}
+                        href={exp.youtube}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-red-500/30 bg-red-500/5 px-4 py-3 font-mono text-xs font-medium uppercase tracking-wider text-foreground transition-colors hover:border-red-500/60 hover:bg-red-500/10"
-                        aria-label={`View YouTube training videos for ${exp.title}`}
+                        className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-primary transition-colors hover:text-primary/80"
                       >
-                        <Play className="h-4 w-4 text-red-500" />
-                        View Training on YouTube
-                        <ExternalLink className="h-3.5 w-3.5 text-muted-foreground" />
+                        <Youtube className="h-3.5 w-3.5" />
+                        Watch Playlist
                       </a>
-                      <p className="mt-2 text-center font-mono text-[9px] text-muted-foreground">
-                        Watch recorded sessions and review the training content
-                      </p>
                     </div>
                   )}
 
