@@ -1,4 +1,4 @@
-import { Code2, CheckCircle2, AlertCircle, Terminal } from "lucide-react";
+import { Code2, CheckCircle2, AlertCircle, Terminal, Award } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import {
   PROBLEM_STATS,
@@ -290,6 +290,20 @@ export function ProblemSolving() {
                       </div>
                     ))}
                   </dl>
+
+                  {/* Certificate link */}
+                  {activity.certificate && (
+                    <a
+                      href={activity.certificate}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${activity.title} certificate`}
+                      className="mt-3 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-emerald-accent transition-colors hover:text-emerald-accent/80"
+                    >
+                      <Award className="h-3 w-3" />
+                      Certificate
+                    </a>
+                  )}
 
                   {/* Pending badge */}
                   {hasPlaceholder && (
