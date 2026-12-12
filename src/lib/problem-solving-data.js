@@ -1,29 +1,23 @@
 /**
  * Problem Solving Data
- * 
- * Fields marked [ADD IN ADMIN] or with verified: false 
- * MUST be confirmed before publishing.
- * 
- * IMPORTANT: only publish VERIFIED statistics.
  */
 
 export const PROBLEM_STATS = [
   {
     label: "Problems Solved",
-    value: "10+",  
+    value: "10+",
     verified: true,
     accent: "primary",
   },
- 
   {
     label: "Competitions",
-    value: "7+",  
+    value: "7+",
     verified: true,
     accent: "primary",
   },
   {
     label: "Contests Entered",
-    value: "5+",  
+    value: "5+",
     verified: false,
     accent: "emerald-accent",
   },
@@ -40,9 +34,10 @@ export const PROBLEM_ACTIVITIES = [
       "Active participation in multiple HackerRank challenges 2026, competitions and solve or build project according to the given problem statement and submitted successfully then achieved certificate.",
     stats: [
       { label: "Event", value: "Orchestrate" },
-      { label: "Type", value: "Golbal" },
+      { label: "Type", value: "Global" },
       { label: "Status", value: "Participated" },
     ],
+    certificate: "https://drive.google.com/file/d/1GmNVpCiP0FuRw_gTDo76G2w7jotY7fdr/view?usp=sharing", // 👈 Google Drive link
     verified: true,
     accent: "primary",
   },
@@ -59,6 +54,7 @@ export const PROBLEM_ACTIVITIES = [
       { label: "Type", value: "Global" },
       { label: "Status", value: "Participated" },
     ],
+    certificate: "https://drive.google.com/file/d/1e8J4nbgbeeP3iT9EcwGqDKljMMSo6yJF/view?usp=sharing", // 👈 Google Drive link
     verified: true,
     accent: "emerald-accent",
   },
@@ -69,73 +65,75 @@ export const PROBLEM_ACTIVITIES = [
     type: "Contest Day",
     title: "M(IT)^2 - The MIT Informatics Tournament",
     description:
-      "Participation in M(IT)^2 - The MIT Informatics Tournament coding challenges organized by Club of the Massachusetts Institute of Technology , a student-run organization composed of current MIT students.",
+      "Participation in M(IT)^2 - The MIT Informatics Tournament coding challenges organized by Club of the Massachusetts Institute of Technology, a student-run organization composed of current MIT students. Successfully qualified Round 1 of the competition.",
     stats: [
       { label: "Events", value: "M(IT)^2" },
       { label: "Type", value: "Global" },
-      { label: "Status", value: "Participated" },
+      { label: "Status", value: "Qualified R1" }, // 👈 certificate ki jagah status
     ],
     profileUrl: null,
+    // certificate: nahi hai — MIT ka certificate nahi mila
     verified: true,
     accent: "primary",
   },
   {
     id: "CALICO",
     number: "04",
-    platform: "UC Barkely",
-    type: "Contest ",
+    platform: "UC Berkeley",
+    type: "Contest",
     title: "CALICO Contest Spring/Fall 2026",
     description:
       "Participation in the California Informatics Competition (CALICO) coding contest Spring/Fall 2026 organized by students at the University of California, Berkeley.",
     stats: [
-      { label: "Events", value: "CALICO " },
+      { label: "Events", value: "CALICO" },
       { label: "Type", value: "Global" },
       { label: "Status", value: "Participated" },
     ],
+    certificate: "https://drive.google.com/file/d/1SG2UuF-fFovhSpHTOQn8QSowViUk4x9H/view?usp=sharing", // 👈 Google Drive link
     profileUrl: null,
     verified: true,
     accent: "primary",
   },
- 
   {
     id: "NASA",
     number: "05",
     platform: "NASA",
     type: "Challenge",
-    title: "NASA App Challenge 2026",
+    title: "NASA Space Apps Challenge 2026",
     description:
-      "Participation in NASA App Challenge 2026 with global team 2026 organized by National Aeronautics and Space Administration in November 14-15.",
+      "Participation in NASA Space Apps Challenge 2026 with an international team, organized by National Aeronautics and Space Administration in November 14–15.",
     stats: [
-      { label: "Events", value: "NASA " },
+      { label: "Events", value: "NASA" },
       { label: "Type", value: "Global" },
       { label: "Status", value: "Participated" },
     ],
+    certificate: "https://drive.google.com/file/d/1jBaBEEk6ICpzfOVSsIhJ3H3qA-5bNSbV/view?usp=sharing", // 👈 Google Drive link
     profileUrl: null,
     verified: true,
     accent: "primary",
   },
   {
-    id: "hackathon",
+    id: "hec-genai-hackathon", // 👈 NAYA ENTRY
     number: "06",
-    platform: "LabLab.ai",
+    platform: "HEC / Pak Angels",
     type: "Hackathon",
-    title: "Hackathons",
+    title: "HEC Generative AI Training & National Hackathon",
     description:
-      "Participation in multiple national and international hackathon with national and international team in 2026 organized by HEC and Internation companies like fortyGuard,IBM,AI Factory ",
+      "Completed the HEC Generative AI training program and participated in the national hackathon organized by Pak Angels, building an AI-powered application as part of the cohort. Received certificate for successful participation and project submission.",
     stats: [
-      { label: "Events", value: "Hackathon " },
-      { label: "Type", value: "Global" },
+      { label: "Event", value: "Gen AI Hackathon" },
+      { label: "Type", value: "National" },
       { label: "Status", value: "Participated" },
     ],
-    profileUrl: null,
+    certificate: "https://drive.google.com/file/d/1WMnH-WD1lry486MWEL7YVduiqv2gMMbs/view?usp=sharing", // 👈 Google Drive link
     verified: true,
-    accent: "primary",
+    accent: "emerald-accent",
   },
+  
 ];
 
 export const PROBLEM_LANGUAGES = [
   { name: "JavaScript", level: "Primary", accent: "primary" },
   { name: "Python", level: "Secondary", accent: "emerald-accent" },
   { name: "C++", level: "Familiar", accent: "emerald-accent" },
- 
 ];
