@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, FolderGit2, ExternalLink, Sparkles, Star } from "lucide-react";
+import { ArrowUpRight, FolderGit2, ExternalLink, Sparkles, Star, Award } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { PROJECTS, PROJECT_CATEGORIES } from "@/lib/projects-data";
 
@@ -21,7 +21,6 @@ function GithubIcon({ className }) {
 export function Projects() {
   const [activeCategory, setActiveCategory] = useState("All");
 
-  // Filter projects based on active category
   const filteredProjects =
     activeCategory === "All"
       ? PROJECTS
@@ -35,7 +34,6 @@ export function Projects() {
       id="projects"
       className="relative overflow-hidden bg-background"
     >
-      {/* Subtle dot grid */}
       <div
         className="pointer-events-none absolute inset-0 -z-10 opacity-[0.03]"
         style={{
@@ -47,9 +45,6 @@ export function Projects() {
       />
 
       <Container className="relative py-16 sm:py-20 lg:py-24">
-        {/* ═══════════════════════════════════════════════
-            HEADING — Editorial
-            ═══════════════════════════════════════════════ */}
         <div>
           <div className="flex items-center gap-3">
             <span className="h-px w-10 bg-primary" />
@@ -67,9 +62,6 @@ export function Projects() {
           </h2>
         </div>
 
-        {/* ═══════════════════════════════════════════════
-            FILTER BAR — Terminal style (WORKING)
-            ═══════════════════════════════════════════════ */}
         <div className="mt-12 flex flex-wrap items-center gap-2 rounded-lg border border-border bg-surface p-3 sm:p-4">
           <div className="flex items-center gap-2 pr-3 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
             <span className="text-primary">$</span>
@@ -99,9 +91,6 @@ export function Projects() {
           </div>
         </div>
 
-        {/* ═══════════════════════════════════════════════
-            EMPTY STATE — No projects match filter
-            ═══════════════════════════════════════════════ */}
         {filteredProjects.length === 0 && (
           <div className="mt-16 flex flex-col items-center justify-center rounded-xl border border-dashed border-border bg-surface/50 py-20 text-center">
             <div className="flex h-12 w-12 items-center justify-center rounded-full border border-border bg-background">
@@ -120,12 +109,8 @@ export function Projects() {
           </div>
         )}
 
-        {/* ═══════════════════════════════════════════════
-            FEATURED PROJECTS — Large cards
-            ═══════════════════════════════════════════════ */}
         {featured.length > 0 && (
           <div className="mt-10">
-            {/* Section label */}
             <div className="flex items-center gap-3">
               <Star className="h-3 w-3 text-primary" />
               <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-primary">
@@ -142,12 +127,8 @@ export function Projects() {
           </div>
         )}
 
-        {/* ═══════════════════════════════════════════════
-            OTHER PROJECTS — Compact cards
-            ═══════════════════════════════════════════════ */}
         {others.length > 0 && (
           <div className="mt-16">
-            {/* Section label */}
             <div className="flex items-center gap-3">
               <FolderGit2 className="h-3 w-3 text-emerald-accent" />
               <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-emerald-accent">
@@ -164,9 +145,6 @@ export function Projects() {
           </div>
         )}
 
-        {/* ═══════════════════════════════════════════════
-            VIEW ALL — Call to action
-            ═══════════════════════════════════════════════ */}
         <div className="mt-16 flex justify-center">
           <Link
             href="/contact"
@@ -196,7 +174,6 @@ function ProjectCard({ project, large = false }) {
           : "group relative flex flex-col overflow-hidden rounded-lg border border-border bg-surface transition-all hover:border-primary/40 hover:shadow-md"
       }
     >
-      {/* ─── Header: number + category + status ─── */}
       <div className="flex items-center justify-between border-b border-border px-4 py-2.5">
         <div className="flex items-center gap-3">
           <span
@@ -245,9 +222,7 @@ function ProjectCard({ project, large = false }) {
         </div>
       </div>
 
-      {/* ─── Body ─── */}
       <div className={large ? "flex-1 p-5 sm:p-6" : "flex-1 p-4 sm:p-5"}>
-        {/* Title */}
         <h3
           className={
             large
@@ -258,12 +233,10 @@ function ProjectCard({ project, large = false }) {
           {project.title}
         </h3>
 
-        {/* Subtitle */}
         <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.15em] text-muted-foreground">
           {project.subtitle}
         </p>
 
-        {/* Description */}
         <p
           className={
             large
@@ -274,7 +247,6 @@ function ProjectCard({ project, large = false }) {
           {project.description}
         </p>
 
-        {/* Contribution (only large) */}
         {large && project.contribution && (
           <div className="mt-4 rounded-md border-l-2 border-primary/40 bg-background/50 pl-3 py-2">
             <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-primary">
@@ -286,7 +258,6 @@ function ProjectCard({ project, large = false }) {
           </div>
         )}
 
-        {/* Technologies */}
         <div className="mt-4 flex flex-wrap gap-1.5">
           {project.technologies.map((tech) => (
             <span
@@ -299,21 +270,22 @@ function ProjectCard({ project, large = false }) {
         </div>
       </div>
 
-      {/* ─── Footer: Actions ─── */}
-      <div className="flex items-center justify-between border-t border-border px-4 py-3">
-        <div className="flex items-center gap-2">
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${project.title} on GitHub`}
-            className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-muted-foreground transition-colors hover:text-primary"
-          >
-            <GithubIcon className="h-3.5 w-3.5" />
-            Code
-          </a>
-        </div>
-        {project.demo && (
+      {/* ─── Footer: Actions (conditional) ─── */}
+      {(project.github || project.demo || project.certificate) && (
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border px-4 py-3">
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${project.title} on GitHub`}
+              className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-muted-foreground transition-colors hover:text-primary"
+            >
+              <GithubIcon className="h-3.5 w-3.5" />
+              Code
+            </a>
+          )}
+          {project.demo && (
             <a
               href={project.demo}
               target="_blank"
@@ -325,7 +297,20 @@ function ProjectCard({ project, large = false }) {
               Demo
             </a>
           )}
-      </div>
+          {project.certificate && (
+            <a
+              href={project.certificate}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${project.title} certificate`}
+              className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-emerald-accent transition-colors hover:text-emerald-accent/80"
+            >
+              <Award className="h-3.5 w-3.5" />
+              Certificate
+            </a>
+          )}
+        </div>
+      )}
     </article>
   );
 }

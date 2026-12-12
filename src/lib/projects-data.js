@@ -19,6 +19,7 @@ export const PROJECTS = [
     technologies: ["Next.js", "Node.js", "MongoDB", "Grok APIs"],
     github: "https://github.com/FAMEHyder/SminDruk",
     demo: "https://smindruk.vercel.app/",
+    // certificate: "", // agar hackathon nahi to comment/omit
     accent: "primary",
   },
   {
@@ -41,6 +42,7 @@ export const PROJECTS = [
     technologies: ["Python", "FastAPI", "Streamlit", "AI Agents"],
     github: "https://github.com/BasitAli164/HeatShield-AI",
     demo: "https://heat-shield-ai-dusky.vercel.app",
+    certificate: "YAHAN_GOOGLE_DRIVE_CERTIFICATE_LINK_DAALEIN", // 👈 apna link yahan
     accent: "emerald-accent",
   },
   {
@@ -63,6 +65,7 @@ export const PROJECTS = [
     technologies: ["Python", "TensorFlow", "OpenCV", "Streamlit"],
     github: "https://github.com/BasitAli164/SignPlusAI",
     demo: "https://sign-plus-ai.vercel.app",
+    certificate: "YAHAN_GOOGLE_DRIVE_CERTIFICATE_LINK_DAALEIN", // 👈 apna link yahan
     accent: "primary",
   },
   {
@@ -105,7 +108,7 @@ export const PROJECTS = [
     description:
       "Fine-tuned BART model for abstractive text summarization. Available for use with the Transformers library.",
     technologies: ["Python", "Transformers", "Hugging Face"],
-    github: "https://github.com/BasitAli164",
+    // github: "https://github.com/BasitAli164", // 👈 code nahi, hata diya
     demo: "https://huggingface.co/BasitAliii/bart_finetuned_model",
     accent: "primary",
   },
@@ -127,7 +130,7 @@ export const PROJECTS = [
     description:
       "Deployed Hugging Face Space for sentiment analysis using rule-based NLP techniques. Publicly accessible for real-time text classification.",
     technologies: ["Python", "Hugging Face Spaces", "NLP"],
-    github: "https://github.com/BasitAli164",
+    // github: "https://github.com/BasitAli164", // 👈 hata diya
     demo: "https://huggingface.co/spaces/BasitAliii/Sentiment_Analysis_Rule_Base",
     accent: "emerald-accent",
   },
@@ -149,7 +152,7 @@ export const PROJECTS = [
     description:
       "A data dashboard providing insights into University of Baltistan department heads and their academic profiles.",
     technologies: ["Python", "Streamlit", "Hugging Face Spaces"],
-    github: "https://github.com/BasitAli164",
+    // github: "https://github.com/BasitAli164", // 👈 hata diya
     demo: "https://huggingface.co/spaces/BasitAliii/Uobs_HODs_Insight",
     accent: "primary",
   },
@@ -171,7 +174,7 @@ export const PROJECTS = [
     description:
       "A dataset of 18 students' images with metadata for face recognition and classification research. Published on Hugging Face.",
     technologies: ["Python", "Hugging Face Datasets", "Computer Vision"],
-    github: "https://github.com/BasitAli164",
+    // github: "https://github.com/BasitAli164", // 👈 hata diya (koi code nahi)
     demo: "https://huggingface.co/datasets/BasitAliii/student_face_dataset",
     accent: "emerald-accent",
   },
@@ -193,7 +196,7 @@ export const PROJECTS = [
     description:
       "A question-answer dataset covering Software Development Life Cycle scenarios. Published on Hugging Face.",
     technologies: ["Python", "Hugging Face Datasets", "NLP"],
-    github: "https://github.com/BasitAli164",
+    // github: "https://github.com/BasitAli164", // 👈 hata diya (koi code nahi)
     demo: "https://huggingface.co/datasets/BasitAliii/sdlc-scenario-based-qa-dataset",
     accent: "primary",
   },
@@ -244,7 +247,7 @@ export const PROJECTS = [
 ];
 
 export const PROJECT_CATEGORIES = [
-  "All",  
+  "All",
   "Hackathon",
   "Generative AI",
   "Web App",
