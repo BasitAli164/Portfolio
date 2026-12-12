@@ -1,18 +1,79 @@
 /**
  * Experience Data
- * 
- * Fields marked [ADD IN ADMIN] MUST be confirmed before publishing.
- * 
- * IMPORTANT: clearly distinguish internship, employment, 
- * volunteer work, and independent projects.
- * 
- * Type values: "Internship", "Employment", "Freelance", "Volunteer", "Independent"
+ *
+ * Type values: "Internship", "Employment", "Freelance", "Volunteer", "Independent", "Collaborative"
  */
 
 export const EXPERIENCES = [
   {
-    id: "akrsp-internship",
+    id: "netbots-developer",
     number: "01",
+    type: "Employment",
+    typeColor: "primary",
+    role: "Web Developer",
+    company: "NetBots",
+    companyNote: "Full-time software development role",
+    location: "Skardu, Pakistan",
+    startDate: "March 2025",
+    endDate: "March 2026",
+    status: "Completed",
+    statusColor: "emerald-accent",
+    current: false,
+    summary:
+      "Worked as a Web Developer for one year, building and shipping production web applications with a team. Contributed to a tourism analytics dashboard, a hotel management software currently deployed in the market, and additional client projects. Gained hands-on production deployment experience — provisioning a VPS, configuring the server, and deploying full-stack applications end-to-end.",
+    responsibilities: [
+      "Built a tourism analytics dashboard with interactive data visualizations",
+      "Worked on a hotel management software — now live in production",
+      "Contributed to multiple client projects alongside the team",
+      "Developed and maintained full-stack features using modern JavaScript frameworks",
+      "Deployed full-stack projects to production: provisioned a Hostinger VPS, installed Ubuntu, configured MongoDB, set up Nginx as a reverse proxy, and managed Node.js processes with PM2",
+      "Handled server environment setup and end-to-end project deployment",
+    ],
+    technologies: [
+      "JavaScript",
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "Ubuntu",
+      "Nginx",
+      "PM2",
+      "Hostinger VPS",
+    ],
+    verified: true,
+    accent: "primary",
+  },
+  {
+    id: "kiro-internship",
+    number: "02",
+    type: "Internship",
+    typeColor: "emerald-accent",
+    role: "Full Stack Development Trainee",
+    company: "Kiro",
+    companyNote: "Kiro Solutions — learning-based internship",
+    location: "Remote",
+    startDate: "November 4, 2025",
+    endDate: "December 2025",
+    status: "Completed",
+    statusColor: "emerald-accent",
+    current: false,
+    summary:
+      "Selected for a learning-based Full Stack Development internship at Kiro after an interview. Worked under the guidance of mentors and team members on real-world project tasks, completing assigned work and participating in structured learning activities. Received a certificate of successful completion.",
+    responsibilities: [
+      "Worked on real-world full-stack development tasks under mentor guidance",
+      "Participated in structured learning activities and team collaboration",
+      "Completed assigned project work and delivered on schedule",
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB", "Git"],
+    certificate: "YAHAN_KIRO_CERTIFICATE_LINK_DAALEIN",
+    verified: true,
+    accent: "emerald-accent",
+  },
+  {
+    id: "akrsp-internship",
+    number: "03",
     type: "Internship",
     typeColor: "primary",
     role: "Web Development Intern",
@@ -30,23 +91,28 @@ export const EXPERIENCES = [
       "Contributed to full-stack web application development",
       "Debugged and tested production features",
       "Assisted with deployment workflows",
-      
     ],
-    technologies: ["JavaScript", "React js", "Next js", "Express js","MongoDB","Node js"],
+    technologies: [
+      "JavaScript",
+      "React.js",
+      "Next.js",
+      "Express.js",
+      "MongoDB",
+      "Node.js",
+    ],
     verified: true,
     accent: "primary",
   },
-  
   {
     id: "hackathon-teams",
-    number: "02",
+    number: "04",
     type: "Collaborative",
     typeColor: "primary",
     role: "Team Developer",
     company: "Hackathon & Team Projects",
     companyNote: "International and local teams",
     location: "Remote / Hybrid",
-    startDate: "January 2026s",
+    startDate: "January 2026",
     endDate: "Present",
     status: "Ongoing",
     statusColor: "emerald-accent",
@@ -58,13 +124,23 @@ export const EXPERIENCES = [
       "Collaborated across time zones with async workflows",
       "Delivered working demos within hackathon timelines",
     ],
-    technologies: ["Python","Javascript","React & Next js", "Express js","Node js" ,"FastAPI", "Streamlit","Vercel", "AI APIs & Models"],
+    technologies: [
+      "Python",
+      "JavaScript",
+      "React & Next.js",
+      "Express.js",
+      "Node.js",
+      "FastAPI",
+      "Streamlit",
+      "Vercel",
+      "AI APIs & Models",
+    ],
     verified: true,
     accent: "primary",
   },
   {
     id: "independent-projects",
-    number: "03",
+    number: "05",
     type: "Independent",
     typeColor: "emerald-accent",
     role: "Full-Stack & AI Developer",
@@ -84,14 +160,25 @@ export const EXPERIENCES = [
       "Participated in hackathons with national & international teams",
       "Focused on production-grade patterns (auth, deployment, testing)",
     ],
-    technologies: ["Python","Javascript","MERN Stack", "SQLite","Numpy & Panda","Matplotelip & SeaBorn","FastAPI", "Streamlit","Vercel & Netlify", "AI APIs & Models"],
+    technologies: [
+      "Python",
+      "JavaScript",
+      "MERN Stack",
+      "SQLite",
+      "NumPy & Pandas",
+      "Matplotlib & Seaborn",
+      "FastAPI",
+      "Streamlit",
+      "Vercel & Netlify",
+      "AI APIs & Models",
+    ],
     verified: true,
     accent: "emerald-accent",
   },
 ];
 
 export const EXPERIENCE_STATS = [
-  { label: "Internships", value: "1+", accent: "primary", verified: true },
+  { label: "Internships", value: "2+", accent: "primary", verified: true },
   { label: "Years Coding", value: "4+", accent: "emerald-accent", verified: true },
   { label: "Team Projects", value: "5+", accent: "primary", verified: true },
   { label: "Domains", value: "AI · Web · Research", accent: "emerald-accent", verified: true },
