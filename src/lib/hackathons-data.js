@@ -87,7 +87,7 @@ location: "Remote / Hybrid",
       project: "ARES – MarsWalk Navigation System",
   projectDescription:
     "Mars surface navigation and mission-planning platform featuring FAST & SAFE route planning, terrain analysis, EVA estimations, round-trip mission planning, and an AI-powered assistant.",
-  status: "Completed",
+  status: "Participated",
   statusColor: "primary",
   result: "Acheived Certificate",
   certificate: "https://drive.google.com/file/d/1jBaBEEk6ICpzfOVSsIhJ3H3qA-5bNSbV/view?usp=sharing",
