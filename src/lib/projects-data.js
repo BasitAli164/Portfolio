@@ -42,7 +42,7 @@ export const PROJECTS = [
     technologies: ["Python", "FastAPI", "Streamlit", "AI Agents"],
     github: "https://github.com/BasitAli164/HeatShield-AI",
     demo: "https://heat-shield-ai-dusky.vercel.app",
-    certificate: "YAHAN_GOOGLE_DRIVE_CERTIFICATE_LINK_DAALEIN", // 👈 apna link yahan
+    certificate: "https://drive.google.com/file/d/1KiL7NjYk7cOy8Elj67nqKIse3Szdy9Fu/view?usp=sharing", // 👈 apna link yahan
     accent: "emerald-accent",
   },
   {
@@ -65,7 +65,7 @@ export const PROJECTS = [
     technologies: ["Python", "TensorFlow", "OpenCV", "Streamlit"],
     github: "https://github.com/BasitAli164/SignPlusAI",
     demo: "https://sign-plus-ai.vercel.app",
-    certificate: "YAHAN_GOOGLE_DRIVE_CERTIFICATE_LINK_DAALEIN", // 👈 apna link yahan
+    certificate: "https://drive.google.com/file/d/1TOuzHUKwJnr3Ndl4eCMEJt5Pic2uWiEU/view?usp=sharing", // 👈 apna link yahan
     accent: "primary",
   },
   {
@@ -243,6 +243,52 @@ export const PROJECTS = [
     github: "https://github.com/BasitAli164/tourism-dashboard",
     demo: "https://tourism-dashboard-vkvq.vercel.app",
     accent: "emerald-accent",
+  },
+    {
+    id: "bug-finder-fixer",
+    number: "05",
+    title: "Bug Finder & Fixer",
+    subtitle: "AI-Powered Code Analysis & Auto-Fix Platform",
+    category: "Hackathon",
+    categoryColor: "emerald-accent",
+    featured: true,
+    status: "Completed",
+    year: "2025",
+    isFYP: false,
+    problem:
+      "Developers spend 40–50% of their time debugging. Small issues like hardcoded passwords, unsafe eval, and SQL injection risks waste hours and are easy to miss. Beginners often copy-paste fixes from Stack Overflow without understanding them.",
+    contribution:
+      "Worked on documentation and presentation — prepared the project PPT, wrote the documentation, and coordinated with the team to present the final submission at IBM Bob Hackathon (organized by IBM and lablab.ai). Did not work on the code itself.",
+    description:
+      "AI-powered full-stack application that analyzes code in any programming language — detecting bugs, security issues, and bad practices, then generating improved code with one-click fixes and plain-language explanations. Built with FastAPI + React and powered by IBM watsonx Granite 20B Code model.",
+    technologies: ["FastAPI", "React", "IBM watsonx", "Granite 20B Code", "Python", "Swagger UI"],
+    github: "https://github.com/Swaggerlish/bugfinderfixer",        // 👈 apna link
+    demo: "https://bugfinderfixer.vercel.app/",            // 👈 apna link
+    certificate: "https://drive.google.com/file/d/1cPW8-_SgXFyQmEYmyfCweJZCpHcgh-BE/view?usp=sharing", // 👈 apna link
+    accent: "emerald-accent",
+  },
+    {
+    id: "hackerrank-orchestrate",
+    number: "05",
+    title: "AI Support Triage Agent",
+    subtitle: "HackerRank Orchestrate — 24-Hour AI Agent Hackathon",
+    category: "Hackathon",
+    categoryColor: "primary",
+    featured: true,
+    status: "Completed",
+    year: "2026",
+    isFYP: false,
+    problem:
+      "Support teams need to triage tickets quickly and safely. The challenge was to build an AI agent in 24 hours that classifies tickets, assesses urgency, decides whether to reply or escalate, and handles high-risk cases (fraud, identity theft, security vulnerabilities) without hallucinating.",
+    contribution:
+      "Built a RAG (Retrieval-Augmented Generation) support triage agent from scratch under 24-hour time pressure. Implemented FAISS vector store with all-MiniLM-L6-v2 sentence-transformers for semantic search across 7,122 documentation chunks from HackerRank, Claude, and Visa. Added a risk detection system to flag high-priority tickets and clear escalation logic for sensitive cases. Powered by Groq's Llama 3.3 70B for low-latency inference. Completed a 30-minute voice-based AI judge interview defending the RAG architecture, retrieval strategy, hallucination prevention, and speed/accuracy trade-offs. Ranked 1231st globally out of 12,885 participants from 48 countries. Received Certificate of Excellence.",
+    description:
+      "Solo 24-hour hackathon project for HackerRank Orchestrate (May 2026). Built an end-to-end AI support triage agent using RAG: semantic retrieval over 7,122 documentation chunks via FAISS and sentence-transformers, risk-aware escalation for fraud/security tickets, and structured CSV output submitted before deadline. Evaluated on code quality, output accuracy, AI chat transcript, and a live AI judge interview.",
+    technologies: ["Python", "pandas", "sentence-transformers", "FAISS", "Groq API", "Llama 3.3 70B"],
+    github: "YAHAN_GITHUB_REPO_LINK_DAALEIN",
+    demo: "YAHAN_LIVE_DEMO_LINK_DAALEIN", // agar live demo nahi hai to yeh line hata dein
+    certificate: "https://drive.google.com/file/d/1GmNVpCiP0FuRw_gTDo76G2w7jotY7fdr/view?usp=sharing",
+    accent: "primary",
   },
 ];
 
