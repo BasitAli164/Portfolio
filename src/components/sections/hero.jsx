@@ -218,7 +218,7 @@ function ChapterPreview({ chapter, number, label, title, href, accent = "primary
                   : "group/link mt-6 inline-flex items-center gap-2 border-b-2 border-primary/60 pb-1 text-sm font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
               }
             >
-              Read chapter
+              Read Chapter 
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
             </Link>
           </div>
