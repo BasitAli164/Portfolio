@@ -213,15 +213,14 @@ export function ProblemSolving() {
               const isEmerald = activity.accent === "emerald-accent";
               const hasPlaceholder =
                 activity.stats.some((s) => s.value.includes("[ADD")) ||
-                activity.platform.includes("[ADD") ||
-                !activity.verified;
+                activity.platform.includes("[ADD");
 
               return (
                 <article
                   key={activity.id}
                   className="group relative flex flex-col overflow-hidden rounded-lg border border-border bg-surface p-5 transition-all hover:border-primary/40 hover:shadow-md"
                 >
-                  {/* Top: number + verification */}
+                  {/* Top: number + certificate */}
                   <div className="flex items-start justify-between">
                     <span
                       className={
@@ -232,28 +231,22 @@ export function ProblemSolving() {
                     >
                       {activity.number}
                     </span>
-                    <span
-                      className={
-                        activity.verified
-                          ? "flex items-center gap-1.5 rounded-full border border-emerald-accent/30 bg-emerald-accent/5 px-2 py-0.5"
-                          : "flex items-center gap-1.5 rounded-full border border-yellow-500/30 bg-yellow-500/5 px-2 py-0.5"
-                      }
-                    >
-                      {activity.verified ? (
-                        <CheckCircle2 className="h-2.5 w-2.5 text-emerald-accent" />
-                      ) : (
-                        <AlertCircle className="h-2.5 w-2.5 text-yellow-500" />
-                      )}
-                      <span
-                        className={
-                          activity.verified
-                            ? "font-mono text-[9px] uppercase tracking-[0.15em] text-emerald-accent"
-                            : "font-mono text-[9px] uppercase tracking-[0.15em] text-yellow-600 dark:text-yellow-400"
-                        }
+
+                    {/* Certificate link (only if exists) */}
+                    {activity.certificate && (
+                      <a
+                        href={activity.certificate}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${activity.title} certificate`}
+                        className="flex items-center gap-1.5 rounded-full border border-emerald-accent/30 bg-emerald-accent/5 px-2 py-0.5 transition-colors hover:bg-emerald-accent/10"
                       >
-                        {activity.verified ? "Verified" : "Pending"}
-                      </span>
-                    </span>
+                        <Award className="h-2.5 w-2.5 text-emerald-accent" />
+                        <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-emerald-accent">
+                          Certificate
+                        </span>
+                      </a>
+                    )}
                   </div>
 
                   {/* Platform label */}
@@ -290,20 +283,6 @@ export function ProblemSolving() {
                       </div>
                     ))}
                   </dl>
-
-                  {/* Certificate link */}
-                  {activity.certificate && (
-                    <a
-                      href={activity.certificate}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`${activity.title} certificate`}
-                      className="mt-3 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-emerald-accent transition-colors hover:text-emerald-accent/80"
-                    >
-                      <Award className="h-3 w-3" />
-                      Certificate
-                    </a>
-                  )}
 
                   {/* Pending badge */}
                   {hasPlaceholder && (
