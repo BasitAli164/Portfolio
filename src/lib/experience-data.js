@@ -123,7 +123,7 @@ export const EXPERIENCES = [
     companyNote: "Kiro Solutions — learning-based internship",
     location: "Remote",
     startDate: "November 4, 2025",
-    endDate: "December 2025",
+    endDate: "4 December 2025",
     status: "Completed",
     statusColor: "emerald-accent",
     current: false,
