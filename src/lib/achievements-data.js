@@ -103,6 +103,48 @@ export const ACHIEVEMENTS = [
     verified: true,
     accent: "emerald-accent",
   },
+  {
+    id: "pef-interactive-training",
+    number: "07",
+    category: "certification",
+    title: "PEF Interactive Training — Resume Writing & Interview Skills",
+    issuer: "Professional Education Foundation",
+    year: "June 19, 2025",
+    type: "Training",
+    description:
+      "Completed a one-day interactive training session organized by PEF at the University of Baltistan. Covered resume writing, interview skills, confidence building, and leadership skills through practical activities and group sessions.",
+    evidence: "https://drive.google.com/file/d/1sWIgAJbqa5PT1gMcpytJxSMZqHA5X6jX/view?usp=sharing",
+    verified: true,
+    accent: "primary",
+  },
+  {
+    id: "coursera-research-paper",
+    number: "08",
+    category: "certification",
+    title: "How to Write a Research Paper",
+    issuer: "Coursera (The University of Faisalabad / HEC)",
+    year: "September 11, 2026",
+    type: "Course Certificate",
+    description:
+      "Successfully completed the online course 'How to Write a Research Paper', authorized by the Higher Education Commission, Pakistan, and offered through Coursera.",
+    evidence: "https://drive.google.com/file/d/1AsQOQTKnvfDQyVDvrNyRv3quQBdSvIB9/view?usp=sharing",
+    verified: true,
+    accent: "emerald-accent",
+  },
+  {
+    id: "hec-ieee-xplore",
+    number: "09",
+    category: "certification",
+    title: "IEEE Xplore Resources Training",
+    issuer: "Higher Education Commission (HEC) & IEEE",
+    year: "2026",
+    type: "Training / Attendance",
+    description:
+      "Attended a one-hour online training session conducted by HEC, titled 'Integrating IEEE Xplore Resources into Your Teaching'. The session was led by the Manager of Client Services for Asia at IEEE and focused on effectively utilizing IEEE Xplore resources.",
+    evidence: "https://drive.google.com/file/d/1Yag7oWQdCGXvbae12AlWO9CTTBJZJQwv/view?usp=sharing",
+    verified: true,
+    accent: "primary",
+  },
 ];
 
 export const LEADERSHIP = [
