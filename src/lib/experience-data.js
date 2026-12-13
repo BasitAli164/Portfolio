@@ -114,13 +114,13 @@ export const EXPERIENCES = [
     accent: "primary",
   },
   {
-    id: "kiro-internship",
+    id: "kivroSolutions-internship",
     number: "04",
     type: "Internship",
     typeColor: "emerald-accent",
     role: "Full Stack Development Trainee",
-    company: "Kiro",
-    companyNote: "Kiro Solutions — learning-based internship",
+    company: "Kivro-Solutions",
+    companyNote: "Kivro Solutions — learning-based internship",
     location: "Remote",
     startDate: "November 4, 2025",
     endDate: "4 December 2025",
@@ -128,7 +128,7 @@ export const EXPERIENCES = [
     statusColor: "emerald-accent",
     current: false,
     summary:
-      "Selected for a learning-based Full Stack Development internship at Kiro after an interview. Worked under the guidance of mentors and team members on real-world project tasks, completing assigned work and participating in structured learning activities. Received a certificate of successful completion.",
+      "Selected for a learning-based Full Stack Development internship at Kivro Solution after an interview. Worked under the guidance of mentors and team members on real-world project tasks, completing assigned work and participating in structured learning activities. Received a certificate of successful completion.",
     responsibilities: [
       "Worked on real-world full-stack development tasks under mentor guidance",
       "Participated in structured learning activities and team collaboration",
