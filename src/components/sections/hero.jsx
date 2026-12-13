@@ -315,6 +315,7 @@ export function Hero() {
                     sizes="300px"
                     className=" object-center object-cover "
                     priority
+                    unoptimized
                   />
                 </div>
 
