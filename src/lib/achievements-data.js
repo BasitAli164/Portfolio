@@ -144,7 +144,7 @@ export const LEADERSHIP = [
     description:
       "Active participation in the University of Baltistan Sports Week, representing the Department of Computer Science cricket team as a batsman.",
     achievements: [],
-    evidence: "YAHAN_SPORT_PROOF_LINK_DAALEIN",
+    evidence: "https://drive.google.com/file/d/13JCeci8DQyVZZrFfvPGdR0ZYTMh0X9KL/view?usp=sharing",
     verified: true,
     accent: "primary",
   },

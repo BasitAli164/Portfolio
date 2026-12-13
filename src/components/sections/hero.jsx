@@ -309,7 +309,7 @@ export function Hero() {
 
                 <div className="relative aspect-square overflow-hidden rounded-full border-2 border-border bg-surface shadow-2xl">
                   <Image
-                    src="/profiles.JPG"
+                    src="/profiles.jpg"
                     alt={PROFILE.name}
                     fill
                     sizes="300px"
