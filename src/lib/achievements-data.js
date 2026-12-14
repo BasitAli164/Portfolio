@@ -185,9 +185,22 @@ export const LEADERSHIP = [
     type: "Membership",
     description:
       "Active participation in the University of Baltistan Sports Week, representing the Department of Computer Science cricket team as a batsman.",
-    achievements: [],
     evidence: "https://drive.google.com/file/d/13JCeci8DQyVZZrFfvPGdR0ZYTMh0X9KL/view?usp=sharing",
     verified: true,
     accent: "primary",
+  },
+  {
+    id: "ccjpo-volunteer",
+    number: "04",
+    role: "Volunteer / Member",
+    organization: "Career Counselling and Job Placement Office (CCJPO), University of Baltistan",
+    period: "2026 – Present",
+    type: "Volunteer",
+    description:
+      "Joined as a member in 2026 and worked voluntarily to support the CCJPO's initiatives. Received a Certificate of Appreciation for valuable contributions and dedicated volunteer services. The office operates in collaboration with the European Union, German Cooperation (GIZ), and NAVTTC.",
+    achievements: [],
+    evidence: "https://drive.google.com/file/d/1aYHqp-lC4g5PreGgFVGXj95G7FkoDKY5/view?usp=sharing",
+    verified: true,
+    accent: "emerald-accent",
   },
 ];
