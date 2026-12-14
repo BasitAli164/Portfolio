@@ -194,7 +194,7 @@ export const LEADERSHIP = [
     number: "04",
     role: "Volunteer / Member",
     organization: "Career Counselling and Job Placement Office (CCJPO), University of Baltistan",
-    period: "2026 – Present",
+    period: "2026 Cabinet",
     type: "Volunteer",
     description:
       "Joined as a member in 2026 and worked voluntarily to support the CCJPO's initiatives. Received a Certificate of Appreciation for valuable contributions and dedicated volunteer services. The office operates in collaboration with the European Union, German Cooperation (GIZ), and NAVTTC.",
