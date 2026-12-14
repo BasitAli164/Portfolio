@@ -131,20 +131,6 @@ export const ACHIEVEMENTS = [
     verified: true,
     accent: "emerald-accent",
   },
-  {
-    id: "hec-ieee-xplore",
-    number: "09",
-    category: "certification",
-    title: "IEEE Xplore Resources Training",
-    issuer: "Higher Education Commission (HEC) & IEEE",
-    year: "2026",
-    type: "Training / Attendance",
-    description:
-      "Attended a one-hour online training session conducted by HEC, titled 'Integrating IEEE Xplore Resources into Your Teaching'. The session was led by the Manager of Client Services for Asia at IEEE and focused on effectively utilizing IEEE Xplore resources.",
-    evidence: "https://drive.google.com/file/d/1Yag7oWQdCGXvbae12AlWO9CTTBJZJQwv/view?usp=sharing",
-    verified: true,
-    accent: "primary",
-  },
 ];
 
 export const LEADERSHIP = [
